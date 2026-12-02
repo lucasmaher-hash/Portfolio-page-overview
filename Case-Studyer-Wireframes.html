@@ -829,7 +829,7 @@ html[data-catalogue="ui"] .flowmap>g>text{fill:var(--catalogue-secondary)}
 :root{--page-accent:#475f7e;--portfolio-rail:#6f6f6f;--specimen-line:rgba(111,111,111,.18);--specimen-pad-block:clamp(44px,6.4vw,82px)}
 body:has(#auftakt),body:has(#flow),body:has(#agent-images){--blue-deep:var(--page-accent);--accent-ink:var(--page-accent);--accent-orange:color-mix(in srgb,var(--page-accent) 61%,#d8e9fd);--blue:var(--accent-orange);--wire-accent:var(--page-accent);--line:var(--specimen-line);--hair:var(--specimen-line);--border-color:var(--specimen-line)}
 /* The section borders replace the page rails, leaving the gaps unruled. */
-.page:has(main>:is(#auftakt,#flow,#agent-images)){border-inline:0}
+.page:has(main>:is(#auftakt,#flow,#agent-images)){border:0}
 main>.chapter:not(#system):not(#struktur){position:relative;margin:0 0 clamp(62px,6vw,84px);padding:var(--specimen-pad-block) var(--chapter-inset);border:1px solid var(--portfolio-rail);border-radius:14px;background:transparent;overflow:visible}
 @media(max-width:860px){main>.chapter:not(#system):not(#struktur){padding-inline:calc(var(--chapter-inset) - 1px)}}
 main>.chapter:not(#system):not(#struktur)>.chapter-heading{margin:0;padding:0;background:transparent;color:var(--blue-deep);position:absolute;top:auto;bottom:calc(100% + 8px);inset-inline:0}
