@@ -1456,7 +1456,7 @@ if (labPie && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-
   });
   // The demo is a playback surface until it is explicitly closed. Keep the transport controls native.
   document.addEventListener('click', e => {
-    if (!activeStep || liveOn || e.target.closest?.('#map-play, #map-seek, #map-close')) return;
+    if (!activeStep || liveOn || e.target.closest?.('#map-play, #map-seek, #map-close, .agent-nav')) return;
     e.preventDefault(); e.stopImmediatePropagation();
     if (skipClick && e.detail !== 0 && map.contains(e.target)) { skipClick = false; return; }
     skipClick = false;
