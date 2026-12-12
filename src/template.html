@@ -421,6 +421,8 @@ main>#auftakt .ph-hero{border-radius:0;margin-inline:calc(-1 * var(--chapter-ins
 .decision-table tr>*+*{border-left:1px solid var(--specimen-line)}
 #alternativen .table-wrap{--matrix-inset:8px;position:relative;background:linear-gradient(to left,color-mix(in srgb,var(--page-accent) 10%,transparent) 0 calc(25% + var(--matrix-inset) / 2),transparent 0);background-clip:padding-box;padding:var(--matrix-inset)}
 .specimen-title{font:650 clamp(19px,2vw,27px)/1.25 'Roboto Flex',sans-serif}
+/* Lucas 12.12.2026: sub-headings inside specimens use the mono display face (OCR-A-BT, regular), never bold Roboto. Small uppercase labels stay sans. */
+main>.chapter:not(#system):not(#struktur) :is(.specimen-title,.research-grid h3,.competitor-profile h3,.insights-panel h3,.closing h3,.stat-head,.chart-title,.profile h3){font-family:'OCR-A-BT',monospace;font-weight:400;letter-spacing:0}
 .specimen-intro{margin:8px 0 20px;color:var(--text-secondary);max-width:58ch}
 .evidence-entries{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .evidence-entries blockquote{display:grid;align-content:start;gap:10px;padding:15px;border:1px solid var(--specimen-line);border-inline-start:2px solid var(--page-accent);background:transparent;border-radius:7px}
