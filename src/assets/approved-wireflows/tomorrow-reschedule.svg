@@ -1,5 +1,4 @@
-<svg class="wireflow-svg" role="img" aria-labelledby="tm-res-title tm-res-desc" viewBox="0 0 1096 701" fill="none" xmlns="http://www.w3.org/2000/svg">
-<title id="tm-res-title">to.morrow · Von Heute nach Morgen</title>
+<svg class="wireflow-svg" role="img" aria-label="to.morrow · Von Heute nach Morgen" aria-describedby="tm-res-desc" viewBox="0 0 1096 701" fill="none" xmlns="http://www.w3.org/2000/svg">
 <desc id="tm-res-desc">Ein Wisch verschiebt die Aufgabe. Rückgängig bleibt ein optionaler Schritt. 01 Ausgangsliste. 02 Nach rechts wischen. 03 Unter Morgen. 04 Optional: Rückgängig.</desc>
 <rect x="0.5" y="0.5" width="1095" height="700" rx="21.4688" fill="#F7F7F7"/>
 <rect x="0.5" y="0.5" width="1095" height="700" rx="21.4688" stroke="#CCCCCC"/>
@@ -143,8 +142,4 @@
 <path d="M262.894 317.755H289.744M283.744 314.255L289.744 317.755L283.744 321.255" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" stroke="#607D9E"/>
 <path d="M572.41 317.755C586.31 317.755 582.47 277.255 596.37 277.255M590.37 273.755L596.37 277.255L590.37 280.755" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" stroke="#607D9E"/>
 <path d="M763.783 443.441C824.263 443.441 807.573 317.771 868.053 317.771M862.053 314.271L868.053 317.771L862.053 321.271" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" stroke="#607D9E"/>
-<rect class="wf-screen" x="42.7" y="155.7" width="195.5" height="419.0" fill="transparent"><title>Heute mit drei Aufgaben, darunter Portfolio senden.</title></rect>
-<rect class="wf-screen" x="314.4" y="155.7" width="195.5" height="419.0" fill="transparent"><title>Portfolio senden wird aus dem Bildschirm nach rechts gezogen.</title></rect>
-<rect class="wf-screen" x="586.1" y="155.7" width="195.5" height="419.0" fill="transparent"><title>Portfolio senden steht unter Morgen. Rückgängig ist verfügbar.</title></rect>
-<rect class="wf-screen" x="857.7" y="155.7" width="195.5" height="419.0" fill="transparent"><title>Optional: Rückgängig stellt Portfolio senden unter Heute wieder her.</title></rect>
 </svg>

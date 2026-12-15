@@ -12,7 +12,7 @@ def node(cx, cy, label, kind='screen', w=W, detail=None):
                          'screen': ('var(--flow-fill,#cbd6e5)', 'var(--accent-orange,#809BBC)', '#1A1A1A')}[kind]
     weight = 600 if kind == 'area' else 500
     if detail:
-        out.append(f'<g class="fm-detail" tabindex="0" role="img" aria-label="{label}: {detail}"><title>{detail}</title>')
+        out.append(f'<g class="fm-detail" tabindex="0" role="img" aria-label="{label}: {detail}">')
     out.append(f'<rect x="{cx - w / 2}" y="{cy - H / 2}" width="{w}" height="{H}" rx="7" style="fill:{fill};stroke:{stroke}" stroke-width="1.2"/>'
                f'<text x="{cx}" y="{cy + 4}" text-anchor="middle" font-size="11.5" font-weight="{weight}" fill="{ink}">{label}</text>')
     if detail:

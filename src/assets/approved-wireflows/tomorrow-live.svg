@@ -1,5 +1,4 @@
-<svg class="wireflow-svg" role="img" aria-labelledby="tm-live-title tm-live-desc" viewBox="0 0 1096 701" fill="none" xmlns="http://www.w3.org/2000/svg">
-<title id="tm-live-title">to.morrow · Von der Eingabe bis zum Abhaken</title>
+<svg class="wireflow-svg" role="img" aria-label="to.morrow · Von der Eingabe bis zum Abhaken" aria-describedby="tm-live-desc" viewBox="0 0 1096 701" fill="none" xmlns="http://www.w3.org/2000/svg">
 <desc id="tm-live-desc">Eine Aufgabe auf dem Sperrbildschirm und in der Dynamic Island. 01 Aufgabe eingeben. 02 Sperrbildschirm. 03 Dynamic Island. 04 Öffnen und abhaken.</desc>
 <rect x="0.5" y="0.5" width="1095" height="700" rx="21.4688" fill="#F7F7F7"/>
 <rect x="0.5" y="0.5" width="1095" height="700" rx="21.4688" stroke="#CCCCCC"/>
@@ -179,8 +178,4 @@
 <path d="M177.142 377.449C262.322 377.449 238.832 430.869 324.002 430.869M318.002 427.369L324.002 430.869L318.002 434.369" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" stroke="#607D9E"/>
 <path d="M499.083 430.87C583.863 430.87 560.473 177.04 645.253 177.04M639.253 173.54L645.253 177.04L639.253 180.54" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" stroke="#607D9E"/>
 <path d="M732.355 177.044C809.025 177.044 787.875 204.634 864.555 204.634M858.555 201.134L864.555 204.634L858.555 208.134" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" stroke="#607D9E"/>
-<rect class="wf-screen" x="42.7" y="155.7" width="195.5" height="419.0" fill="transparent"><title>Live: Aufgabe eingeben und die Tastatur schließen.</title></rect>
-<rect class="wf-screen" x="314.4" y="155.7" width="195.5" height="419.0" fill="transparent"><title>Die Aufgabe bleibt auf dem Sperrbildschirm sichtbar.</title></rect>
-<rect class="wf-screen" x="586.1" y="155.7" width="195.5" height="419.0" fill="transparent"><title>Geschlossene Dynamic Island mit blau markiertem Live-Ring.</title></rect>
-<rect class="wf-screen" x="857.7" y="155.7" width="195.5" height="419.0" fill="transparent"><title>Geöffnete Dynamic Island mit weiß durchgestrichener Aufgabe und Abhak-Kreis mit Haken.</title></rect>
 </svg>
